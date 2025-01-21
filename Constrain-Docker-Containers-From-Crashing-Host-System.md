@@ -32,10 +32,9 @@ MemoryMax=10G
 # Disabling swap is a good idea
 MemorySwapMax=0
 
-IOAccounting=on
-
 # Tweak this according to your disk layout
 # I'm giving this slice the lowest priority to my SSD w/ a target latency of 100ms or less
+IOAccounting=on
 IODeviceWeight=/dev/nvme0n1 1
 IODeviceLatencyTargetSec=/dev/nvme0n1 100ms
 ```
